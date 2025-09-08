@@ -1,0 +1,10 @@
+^C:\USERS\VOLDE\DESKTOP\SEMANTICA\BUILD\CMAKEFILES\093456B387D7C126E3349E0D47A8FF04\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/volde/Desktop/semantica -BC:/Users/volde/Desktop/semantica/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/volde/Desktop/semantica/build/vector_smart.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

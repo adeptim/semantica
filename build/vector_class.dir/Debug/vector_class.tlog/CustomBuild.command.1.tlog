@@ -1,0 +1,10 @@
+^C:\USERS\VOLDE\DESKTOP\SEMANTICA\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/volde/Desktop/semantica -BC:/Users/volde/Desktop/semantica/build --check-stamp-file C:/Users/volde/Desktop/semantica/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
